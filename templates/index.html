@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>Exam Registration</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+  body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+
+    background-image:
+        linear-gradient(
+            rgba(165, 33, 106, 0.75),
+            rgba(27, 48, 141, 0.75)
+        ),
+        url("/regis.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    justify-content: center;
+    align-items: center;
+}
+
+    .container {
+    width: 100%;
+    max-width: 600px;
+
+    padding: 35px;
+
+    background: rgba(255, 255, 255, 0.18);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.35);
+    transition: 0.5s;    
+}
+.container:hover{
+    transform: translateY(-5px);
+}
+    h1 {
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 35px;
+        color: #222;
+    }
+
+    .description {
+        text-align: center;
+        color: #666;
+        margin-bottom: 25px;
+    }
+
+    .form-group {
+        margin-bottom: 18px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 7px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100%;
+        padding: 11px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 15px;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+        outline: none;
+        border-color: #007bff;
+    }
+
+    textarea {
+        resize: vertical;
+        min-height: 90px;
+    }
+
+    .submit-btn {
+        width: 100%;
+        padding: 12px;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .submit-btn:hover {
+        background: #0056b3;
+    }
+
+    .required {
+        color: red;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+```
+<h1>Exam Registration Form</h1>
+
+<p class="description" style="color:black">
+    Clearly fill the form below and ensure to indicate the courses registered for.
+</p>
+
+<form action="/register" method="POST">
+
+    <div class="form-group">
+        <label>
+            Student Name <span class="required">*</span>
+        </label>
+
+        <input
+            type="text"
+            name="student_name"
+            placeholder="Enter student name"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label>
+            Student Registration Number <span class="required">*</span>
+        </label>
+
+        <input
+            type="text"
+            name="registration_number"
+            placeholder="Enter registration number"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label>
+            Registered Course <span class="required">*</span>
+        </label>
+
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option value="Computer Science Engineering">
+                Computer Science Engineering
+            </option>
+            <option value="Information Technology">
+                Information Technology
+            </option>
+            <option value="Electronics and Communication Engineering">
+                Electronics and Communication Engineering
+            </option>
+            <option value="Electrical and Electronics Engineering">
+                Electrical and Electronics Engineering
+            </option>
+            <option value="Mechanical Engineering">
+                Mechanical Engineering
+            </option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>
+            Exams Start <span class="required">*</span>
+        </label>
+
+        <input
+            type="date"
+            name="exam_start"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label>
+            Exams End <span class="required">*</span>
+        </label>
+
+        <input
+            type="date"
+            name="exam_end"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+        <label>Comment</label>
+
+        <textarea
+            name="comment"
+            placeholder="Enter your comments (optional)"
+        ></textarea>
+    </div>
+
+    <button type="submit" class="submit-btn">
+        Submit
+    </button>
+
+</form>
+```
+
+</div>
+
+</body>
+</html>
